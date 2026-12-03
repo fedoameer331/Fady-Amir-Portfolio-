@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fady Amir — UI/UX Designer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Fady Amir , UI/UX Designer specializing in user-centered interfaces, wireframing, prototyping, responsive web and mobile design, and scalable design systems."
+  />
+
+  <!-- Open Graph Metadata (Replace placeholder values with your real information) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="[Fady] — UI/UX Designer Portfolio" />
+  <meta
+    property="og:description"
+    content="Designing digital experiences that make a difference. Explore case studies, UI/UX services, and design systems."
+  />
+  <meta property="og:image" content="assets/images/profile.png" />
+  <meta property="og:url" content="https://example.com/" />
+
+  <!-- Typography: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Floating Glass Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar glass-panel" aria-label="Primary navigation">
+      <a href="#home" class="navbar__brand" aria-label="Go to Home section">
+        <span class="navbar__brand-mark" id="nav-brand-mark">FA</span>
+        <span class="navbar__brand-name" id="nav-brand-name">[Fady Amir]</span>
+      </a>
+
+      <button
+        type="button"
+        class="navbar__toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="navbar__toggle-line"></span>
+        <span class="navbar__toggle-line"></span>
+        <span class="navbar__toggle-line"></span>
+      </button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="#home" class="navbar__link is-active" data-nav-section="home">Home</a></li>
+        <li><a href="#about" class="navbar__link" data-nav-section="about">About</a></li>
+        <li><a href="#education" class="navbar__link" data-nav-section="education">Education</a></li>
+        <li><a href="#skills" class="navbar__link" data-nav-section="skills">Skills</a></li>
+        <li><a href="#projects" class="navbar__link" data-nav-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="navbar__link" data-nav-section="certifications">Certifications</a></li>
+        <li><a href="#feedback" class="navbar__link" data-nav-section="feedback">Feedback</a></li>
+        <li><a href="#services" class="navbar__link" data-nav-section="services">Services</a></li>
+        <li><a href="#bundles" class="navbar__link" data-nav-section="bundles">Bundles</a></li>
+        <li><a href="#contact" class="navbar__link navbar__link--cta" data-nav-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="section hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="section-eyebrow" id="hero-role-label">UI/UX DESIGNER</span>
+          <h1 class="hero__title" id="hero-heading">
+            Designing Digital Experiences That Make a Difference.
+          </h1>
+          <p class="hero__description" id="hero-intro">
+            Crafting intuitive interfaces, scalable design systems, and research-informed digital products built around clarity, usability, and measurable purpose.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>View My Work</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__image-frame">
+            <img
+              src="assets/images/profile.png"
+              alt="Portrait of [Your Name], UI/UX Designer"
+              class="hero__image"
+              id="hero-image"
+              width="640"
+              height="720"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">ABOUT</span>
+          <h2 class="section-title" id="about-heading">Design With Clarity and Intent</h2>
+        </div>
+
+        <div class="about__layout">
+          <div class="about__media reveal">
+            <div class="about__image-frame glass-panel">
+              <img
+                src="assets/images/about.png"
+                alt="Design craft preview"
+                class="about__image"
+                id="about-image"
+                loading="lazy"
+                width="640"
+                height="560"
+              />
+            </div>
+          </div>
+
+          <div class="about__content reveal">
+            <p class="about__intro" id="about-intro"></p>
+
+            <div class="about__pillars">
+              <article class="glass-card about__pillar">
+                <h3 class="about__pillar-title">Design Philosophy</h3>
+                <p class="about__pillar-text" id="about-philosophy"></p>
+              </article>
+
+              <article class="glass-card about__pillar">
+                <h3 class="about__pillar-title">Design Approach</h3>
+                <p class="about__pillar-text" id="about-approach"></p>
+              </article>
+            </div>
+
+            <div class="about__actions">
+              <a
+                href="assets/files/cv.pdf"
+                class="btn btn--primary"
+                id="download-cv-btn"
+                download="UI-UX-Designer-CV.pdf"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download CV</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editable Statistics Cards -->
+        <div class="stats-grid" id="stats-grid" aria-label="Editable portfolio metrics"></div>
+      </div>
+    </section>
+
+    <!-- 3. Education Section -->
+    <section id="education" class="section education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">EDUCATION</span>
+          <h2 class="section-title" id="education-heading">Academic Background</h2>
+          <p class="section-subtitle">
+            Formal education, design foundations, and specialized academic training.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline"></div>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">SKILLS</span>
+          <h2 class="section-title" id="skills-heading">Capabilities &amp; Toolset</h2>
+          <p class="section-subtitle">
+            Core UI/UX disciplines, industry-standard design tools, and collaborative practices.
+          </p>
+        </div>
+
+        <div class="bento-grid" id="skills-bento-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">SELECTED WORK</span>
+            <h2 class="section-title" id="projects-heading">Projects &amp; Case Studies</h2>
+            <p class="section-subtitle">
+              Structured case studies detailing user flows, wireframes, and visual execution.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <div class="projects__footer">
+          <button type="button" class="btn btn--secondary" id="load-more-projects" hidden>
+            Load More Projects
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certifications Section -->
+    <section id="certifications" class="section certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">CREDENTIALS</span>
+          <h2 class="section-title" id="certifications-heading">Certifications</h2>
+          <p class="section-subtitle">
+            Verified credentials and structured coursework. Replace placeholder slots with your certificates in data.js.
+          </p>
+        </div>
+
+        <div class="certifications-grid" id="certifications-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Feedback Section -->
+    <section id="feedback" class="section feedback" aria-labelledby="feedback-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">FEEDBACK</span>
+          <h2 class="section-title" id="feedback-heading">Client &amp; Team Perspectives</h2>
+          <p class="section-subtitle">
+            Verified feedback from clients, colleagues, and product collaborators.
+          </p>
+        </div>
+
+        <div id="feedback-container"></div>
+      </div>
+    </section>
+
+    <!-- 8. Services Section -->
+    <section id="services" class="section services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">SERVICES</span>
+          <h2 class="section-title" id="services-heading">How I Can Help</h2>
+          <p class="section-subtitle">
+            Focused UI/UX engagements tailored to product teams, founders, and growing digital brands.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Bundles / Packages Section -->
+    <section id="bundles" class="section bundles" aria-labelledby="bundles-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">PACKAGES</span>
+          <h2 class="section-title" id="bundles-heading">Design Bundles</h2>
+          <p class="section-subtitle">
+            Flexible engagement scopes structured around your project stage. Select a bundle to start a conversation.
+          </p>
+        </div>
+
+        <div class="bundles-grid" id="bundles-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Section -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">CONTACT</span>
+          <h2 class="section-title" id="contact-heading">Start a Conversation</h2>
+        </div>
+
+        <div class="contact__layout">
+          <aside class="contact__info glass-card reveal" aria-label="Direct contact channels">
+            <h3 class="contact__info-title">Direct Channels</h3>
+            <p class="contact__info-text" id="contact-intro"></p>
+
+            <div class="contact__meta">
+              <p class="contact__meta-item" id="contact-availability"></p>
+              <p class="contact__meta-item" id="contact-location"></p>
+            </div>
+
+            <ul class="contact__channels" id="contact-channels"></ul>
+          </aside>
+
+          <form class="contact__form glass-card reveal" id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="contact-name" class="form-label">
+                  Full Name <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="fullName"
+                  class="form-input"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="form-error" id="error-fullName" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">
+                  Email Address <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="name@company.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="form-error" id="error-email" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject" class="form-label">
+                  Subject <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="Brief project or inquiry title"
+                  required
+                />
+                <span class="form-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-service" class="form-label">
+                  Service Required <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <select id="contact-service" name="service" class="form-select" required>
+                  <option value="">Select a service</option>
+                </select>
+                <span class="form-error" id="error-service" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-bundle" class="form-label">Selected Bundle</label>
+                <select id="contact-bundle" name="bundle" class="form-select">
+                  <option value="">No specific bundle (Custom scope)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-budget" class="form-label">
+                  Project Budget <span class="optional-mark">(Optional)</span>
+                </label>
+                <input
+                  type="text"
+                  id="contact-budget"
+                  name="budget"
+                  class="form-input"
+                  placeholder="e.g. Flexible / To be discussed"
+                />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="contact-message" class="form-label">
+                  Message <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-textarea"
+                  rows="5"
+                  placeholder="Share your product goals, timeline, and any helpful context..."
+                  required
+                ></textarea>
+                <span class="form-error" id="error-message" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary" id="submit-email-btn">
+                <span class="btn__spinner" aria-hidden="true" hidden></span>
+                <span class="btn__label">Send Message</span>
+              </button>
+
+              <button type="button" class="btn btn--whatsapp" id="submit-whatsapp-btn">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Send via WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__cta glass-card reveal">
+        <div>
+          <span class="section-eyebrow">NEXT STEP</span>
+          <h2 class="footer__heading">Let's Work Together</h2>
+          <p class="footer__subtext">
+            Looking to shape a new digital product or refine an existing interface? Reach out to discuss your scope.
+          </p>
+        </div>
+        <a href="#contact" class="btn btn--primary">Start a Project</a>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__identity">
+          <span class="footer__brand" id="footer-brand">[Your Name]</span>
+          <p class="footer__copyright" id="footer-copyright">
+            &copy; <span id="footer-year"></span> [Your Name]. All rights reserved.
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#bundles">Bundles</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer__socials" id="footer-socials" aria-label="Social media links"></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Certificate Preview Modal -->
+  <div
+    class="modal"
+    id="certificate-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+    hidden
+  >
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog glass-panel">
+      <button type="button" class="modal__close" id="cert-modal-close" aria-label="Close certificate preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="modal__media">
+        <img src="" alt="" id="cert-modal-image" class="modal__image" />
+      </div>
+      <div class="modal__body">
+        <h3 class="modal__title" id="cert-modal-title"></h3>
+        <p class="modal__meta" id="cert-modal-meta"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service Details Modal -->
+  <div
+    class="modal"
+    id="service-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="service-modal-title"
+    hidden
+  >
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--compact glass-panel">
+      <button type="button" class="modal__close" id="service-modal-close" aria-label="Close service details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="modal__body">
+        <span class="section-eyebrow">SERVICE DETAILS</span>
+        <h3 class="modal__title" id="service-modal-title"></h3>
+        <p class="modal__description" id="service-modal-description"></p>
+        <h4 class="modal__subheading">Typical Deliverables</h4>
+        <ul class="modal__list" id="service-modal-deliverables"></ul>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--primary" id="service-modal-contact-btn">
+            Inquire About This Service
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui-common.js"></script>
+  <script src="assets/js/contact.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
