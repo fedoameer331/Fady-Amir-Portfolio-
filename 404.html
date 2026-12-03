@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | UI/UX Designer Portfolio</title>
+  <meta name="description" content="The requested page could not be found." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar glass-panel" aria-label="Error page navigation">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__brand-mark" id="nav-brand-mark">[YN]</span>
+        <span class="navbar__brand-name" id="nav-brand-name">[Your Name]</span>
+      </a>
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html#home" class="navbar__link">Home</a></li>
+        <li><a href="index.html#projects" class="navbar__link">Projects</a></li>
+        <li><a href="index.html#contact" class="navbar__link navbar__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="error-page">
+    <div class="container">
+      <section class="not-found glass-card" aria-labelledby="error-404-title">
+        <span class="section-eyebrow">ERROR 404</span>
+        <h1 class="not-found__code" aria-hidden="true">404</h1>
+        <h2 class="not-found__title" id="error-404-title">Page Not Found</h2>
+        <p class="not-found__text">
+          The page you are looking for may have been moved, renamed, or does not exist.
+        </p>
+        <div class="not-found__actions">
+          <a href="index.html" class="btn btn--primary">Back to Home</a>
+          <a href="index.html#projects" class="btn btn--secondary">View Projects</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script>
+    if (typeof portfolioData !== "undefined" && portfolioData.profile) {
+      const mark = document.getElementById("nav-brand-mark");
+      const name = document.getElementById("nav-brand-name");
+      if (mark) mark.textContent = portfolioData.profile.brandMark;
+      if (name) name.textContent = portfolioData.profile.name;
+    }
+  </script>
+</body>
+</html>
